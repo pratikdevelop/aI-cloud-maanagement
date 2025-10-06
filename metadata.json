@@ -1,0 +1,5 @@
+{
+  "name": "AI Cloud Management Dashboard",
+  "description": "An AI-powered Cloud Management Application that helps users monitor, optimize, and control their cloud infrastructure. This application provides a core dashboard UI with metrics, charts, and an AI chat assistant.",
+  "requestFramePermissions": []
+}
